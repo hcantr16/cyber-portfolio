@@ -12,5 +12,5 @@ Aspiring Cyber Security Professional with a background in Mathematics and Physic
 This portfolio documents my daily and weekly progress in building practical cybersecurity skills.
 
 ## Contact
-Email: [Your email here]  
-LinkedIn: [Your LinkedIn here]
+Email: harrisoncantrill1@gmail.com  
+LinkedIn: https://www.linkedin.com/in/harrison-cantrill-85b835242/
